@@ -91,6 +91,8 @@ re-wire new ones. They usual appear in the subordinate sub-levels or are connect
 ### OK, I got everything working. How do I shoot the turret?
 Unlike many other reproductions of Iron Nest, mine repeats the original loading algorithm as close as possible. The only difference is that
 you need to manually control assembly and disassembly of the gun with the lever on the gun elevation panel. Assemble it before evelation
-and disassemble after you fire it. Currently, the automation opportunities are limited because no programming is used to implement the gun behavior.
+and disassemble after you fire it.
+
+Currently, the automation opportunities are limited because no programming is used to implement the gun behavior.
 The same goes for manual loading of shells into the revolver magazine, raising of the levers on the fire control console and other things which
 the original game does on the background while Minecraft simply doesn't let happen without custom mods or cumbersome workarounds.
