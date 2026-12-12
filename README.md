@@ -1,4 +1,7 @@
+**English | [Русский](README_ru.md)**
+
 # Iron Nest: Create Edition
+
 A public and free reproduction of Iron Nest from the [famous game](https://store.steampowered.com/app/2950790/IRON_NEST_Heavy_Turret_Simulator) in Minecraft
 using [Create: Aeronautics](https://modrinth.com/mod/create-aeronautics) and a bunch of other mods. The contraption has two working guns, a turning turret and
 a spacious hull with basic Survival tools and the pilot's cab. It is powered by a Survival-friendly passive steam engine.
@@ -84,7 +87,7 @@ There are two issues, both on the behalf of the used mods:
 This might be the same issue with the Servo Motor as I described before. Only a Wrench can fix it without block deconstruction.
 
 ### I can see glitched wires all around / Some electrical connectors aren't properly connected
-These are issues related compatibility between Sable and Create: CAA wires. Sometimes, (re-)assembly of a simulated contraption may cause
+These are issues related to compatibility between Sable and Create: CAA wires. Sometimes, (re-)assembly of a simulated contraption may cause
 positioning errors in rendering of CAA wires or even their breakage. The only solution is to destroy connectors with problematic wires and
 re-wire new ones. They usual appear in the subordinate sub-levels or are connected to the ones located there.
 
