@@ -27,7 +27,6 @@ Table from Create.
 - **Sable**
 - **Create: Copycats+**
 - **Create: Aeronautics**
-- **Create: Crafts & Additions**
 - **Create: Transmissions & Linkage** - each leg must have two hydraulic rods in the Free mode, but Sable Photomancy cannot copy them properly for some reason
 - **Let it walk**
 - **Create: Big Cannons**
@@ -41,9 +40,12 @@ Table from Create.
 - **Create: Smoke Stacks**
 - **Spotlights or Something** (Searchlights)
 - **Create: Bits 'n' Bobs**
+- **Drive-By-Sable**
 
 ### Required but currently not used
-- **CC: Tweaked** - might be required due to the pre-placed Monitor blocks
+- **CC: Tweaked** - might be required due to the pre-placed blocks
+- **CC: Sable**
+- **CC: Wireless Peripheral Sable**
 
 ### Required fixes
 - **Aeronautics: Deployer Direction Fix** - fixes bugs related to Powder Charge orientation
@@ -77,19 +79,15 @@ There are three ways you can get in the Iron Nest:
 3. The emergency exit in the pilot's cab; accessible from the ground if the Walker Core is parked, but it can be opened only from inside
 
 ### The top trapdoor does not function. How do I fix it?
-There are two issues, both on the behalf of the used mods:
-1. The trapdoor is actually powered by two arrays of water wheels hidden in the side lights. Sable Photomancy might have copied them and
-   the water around them with a broken state. Just put a block in the water around them and then destroy it to remove the broken state and
-   restore the standby power.
-2. Servo Motors from Create: CAA sometimes lose connection to the attached blocks. Try to rotate one with a Wrench for 4 times to unfreeze them.
+The trapdoor is actually powered by two arrays of water wheels hidden in the side lights. Sable Photomancy might have copied them and
+the water around them with a broken state. Just turn the hand crank located above the docking door section to fix it.
 
-### The ladder doesn't move up when the trapdoor is closed / The gun loading chute doesn't get unfolded
-This might be the same issue with the Servo Motor as I described before. Only a Wrench can fix it without block deconstruction.
+### Some mechanisms are not working/responsing
+This schematic uses a Network Archor to restore the Drive-By-Sable connections. The function is marked as WIP and may have some bugs.
+It might also remove all connections from blocks that are not currently on their place as they were moved away as parts of a contraption.
+It occurs because Drive-By-Sable links a cable to the block position rather than the block itself, so the Network Anchor might has taken
+the empty positions as invalid/outdated outputs and ignored them.
 
-### I can see glitched wires all around / Some electrical connectors aren't properly connected
-These are issues related to compatibility between Sable and Create: CAA wires. Sometimes, (re-)assembly of a simulated contraption may cause
-positioning errors in rendering of CAA wires or even their breakage. The only solution is to destroy connectors with problematic wires and
-re-wire new ones. They usual appear in the subordinate sub-levels or are connected to the ones located there.
 
 ### OK, I got everything working. How do I shoot the turret?
 Unlike many other reproductions of Iron Nest, mine repeats the original loading algorithm as close as possible. The only difference is that
