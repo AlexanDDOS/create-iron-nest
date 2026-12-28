@@ -53,6 +53,7 @@
 - **Synaxis: Control Engineering**
 - **\[Let it walk\] Control Addition**
 - **Create:Artillery**
+- **Create: Horns n' Whistles**
 
 ### Требуемые фиксы
 - **Aeronautics: Deployer Direction Fix** - исправляет баги с ориентацией пороховых зарядов

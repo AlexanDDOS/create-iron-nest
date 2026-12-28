@@ -53,6 +53,7 @@ downloading them right in the game with `wget`.
 - **Synaxis: Control Engineering**
 - **\[Let it walk\] Control Addition**
 - **Create:Artillery**
+- **Create: Horns n' Whistles**
 
 ### Required fixes
 - **Aeronautics: Deployer Direction Fix** - fixes bugs related to Powder Charge orientation
