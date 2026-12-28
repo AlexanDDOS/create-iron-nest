@@ -10,13 +10,20 @@ This repository currently contains no code, but I will add some in the future fo
 The contraption itself is provided as an NBT file for [Sable Photomancy](https://modrinth.com/mod/sable-schematic-tool). It is **NOT** compatible with the Schematic
 Table from Create.
 
+## AI Disclosure
+This project itself currently does not contain any AI-assisted assets, but it heavily relies on some Minecraft mods that are known to be vibecoded and/or containing
+AI-generated assets. If you are not fine with adding anything related to AI in your Minecraft modpack, please refrain from downloading this schematic.
+
+This disclaimer also implies that, unless my view on using AI suddenly changes, some AI-assisted assets may appear in future updates without prior notice.
+I have a life after all, and I dislike people who fanatically try to cancel AI everywhere. You were warned!
+
 ## Deployment Guide
 1. Grab Sable Blueprint Tool from Sable Photomancy
 2. Press Tab and select the Iron Nest schematics
 3. Click RMB on your desired surface
-4. ???
-5. ~~PROFIT~~
-6. Check up the "FAQ and Known Issues" section as you might have issues with a 90%+ probability
+4. Follow instructions on Synaxis motors and CC: Tweaked computers. This includes moving other files from this repository in your save folder or
+downloading them right in the game with `wget`.
+5. If you have problems, check up the "FAQ and Known Issues"
 
 ## Mod List
 **Recommended game version:** 1.21.1 with NeoForge
@@ -34,24 +41,25 @@ Table from Create.
 - **Design'n'Decor**
 - **Create: Interiors**
 - **Create: Steel Armor Blocks**
-- **Dashpanel**
-- **Dashpanel: Extra**
-- **Dashpanel: Expanded**
+- **Dashpanel** - as a dependency of Let It Walk!
 - **Create: Smoke Stacks**
 - **Spotlights or Something** (Searchlights)
-- **Create: Bits 'n' Bobs**
+- **Create Bits 'n' Bobs**
 - **Drive-By-Sable**
-
-### Required but currently not used
-- **CC: Tweaked** - might be required due to the pre-placed blocks
+- **CC: Tweaked**
 - **CC: Sable**
 - **CC: Wireless Peripheral Sable**
+- **Synaxis**
+- **Synaxis: Control Engineering**
+- **\[Let it walk\] Control Addition**
+- **Create:Artillery**
 
 ### Required fixes
 - **Aeronautics: Deployer Direction Fix** - fixes bugs related to Powder Charge orientation
 - **Create: Phantom Stress Fix** - fixes phantom stress which causes engine stalling from overstress
 
 ### Recommended mods
+- **Computer Craft: ReCreated** (resourcepack)
 - **Sodium**
 - **Distant Horizons** or **Voxy**
 - **Separate Sable Render Distance** - prevents fading-out of the Iron Nest in third person and far away
@@ -74,13 +82,21 @@ Table from Create.
 ## FAQ and Known Issues
 ### How do I get in the Iron Nest?
 There are three ways you can get in the Iron Nest:
-1. The top trapdoor which can be activated from the either side by pressing the nearby button, even when the engine is stopped
+1. The top trapdoor which can be activated by turning the valve handle on it or by pressing from inside, even when the engine is stopped
 2. The docking door which can be opened from inside while the engine is running
 3. The emergency exit in the pilot's cab; accessible from the ground if the Walker Core is parked, but it can be opened only from inside
 
 ### The top trapdoor does not function. How do I fix it?
-The trapdoor is actually powered by two arrays of water wheels hidden in the side lights. Sable Photomancy might have copied them and
-the water around them with a broken state. Just turn the hand crank located above the docking door section to fix it.
+It might be a problem on the Drive-by-Sable side. Take Cable and check if the comparator inside the trapdoor is connected to the Synaxis
+input port on the other side. The other side now should always work fine.
+
+### Why do I need some manual preparations before I can use my Iron Nest?
+These preparations are not critically important for the Iron Nest to function, but you will not get most control feedback until you
+complete them. The reason is that CC: Tweaked stores computer filesystems in a seperate sub-directory of the save folder rather than in
+NBT data, thus I cannot pack the required software into the contraption schematic. You need to install it manually. Plus, another
+CC-related mod, CC Synaxis Connector, has a [critical bug](https://github.com/MIKOALOPEX/CCSynaxisConnector/issues/4) during loading
+multiple copies of the same schematic. In order to protect your worlds from crashing and corruption, you also have to manully restore 
+some missing Synaxis components and connections.
 
 ### Some mechanisms are not working/responsing
 This schematic uses a Network Archor to restore the Drive-By-Sable connections. The function is marked as WIP and may have some bugs.
